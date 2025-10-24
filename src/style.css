@@ -1,5 +1,10 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    background: #05c46b;
 }
+
+.footer {
+    transform: rotate(180deg);
+}
+
